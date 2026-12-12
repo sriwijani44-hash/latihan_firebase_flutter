@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852183789807",
+    "project_id": "latihan-firebase-flutter-6bf16",
+    "storage_bucket": "latihan-firebase-flutter-6bf16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852183789807:android:1671cba7ec6cd7bff9eb1a",
+        "android_client_info": {
+          "package_name": "com.example.latihan_firebase_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2XtjTWLltoesbWm0X3h0tDFXz-BJ_O2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
